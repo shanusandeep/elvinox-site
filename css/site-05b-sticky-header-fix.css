@@ -1,0 +1,21 @@
+/* Elevators quick links become the sticky header as the full-screen image scrolls out.
+   The transparent primary navigation remains unchanged over each hero image. */
+#p-terra .subnav{
+  position:sticky!important;
+  top:0!important;
+  z-index:95!important;
+  background:rgba(246,243,236,.97)!important;
+  border-top:0!important;
+  border-bottom:1px solid rgba(162,123,69,.26)!important;
+  box-shadow:0 8px 24px rgba(6,21,25,.10);
+  backdrop-filter:blur(14px)!important;
+  -webkit-backdrop-filter:blur(14px)!important;
+}
+#p-terra .subnav .wrap{justify-content:center;align-items:center;min-height:64px;gap:10px;scrollbar-width:thin}
+#p-terra .subnav a{background:transparent;border:1px solid transparent;color:#18352f;transition:background .2s,color .2s,border-color .2s}
+#p-terra .subnav a:hover,#p-terra .subnav a:focus-visible{background:rgba(186,152,100,.12);border-color:#ba9864;color:#795b31}
+#p-terra [id]{scroll-margin-top:82px}
+@media(max-width:700px){
+  #p-terra .subnav .wrap{justify-content:flex-start;min-height:58px;gap:2px}
+  #p-terra .subnav a{font-size:13px;padding:8px 12px}
+}

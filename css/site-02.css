@@ -1,0 +1,25 @@
+
+/* Elvinox hybrid: Claude's content structure / typography + ChatGPT page openings and navigation */
+:root{--hybrid-ivory:#f2efe9;--hybrid-gold:#a27b45}
+body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+h1,h2,h3,.serif{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif}
+.elvinox-header{position:sticky;top:0;z-index:60;background:rgba(242,239,233,.96);backdrop-filter:blur(12px);border-bottom:1px solid #ddd6c8}
+.elvinox-header .bar{height:86px;gap:22px;width:min(1500px,94vw)}
+.elvinox-header .brand{flex:0 0 auto;display:flex;align-items:center;min-width:0}
+.elvinox-header .brand img{height:auto;max-height:65px;width:205px;object-fit:contain;background:transparent;border:0;filter:none}
+.elvinox-header nav{display:flex;gap:clamp(13px,1.6vw,26px);align-items:center;margin-left:auto}
+.elvinox-header nav a{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:500;color:#2b3f44;white-space:nowrap;padding:8px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.elvinox-header nav a:hover,.elvinox-header nav a.on{border-color:var(--hybrid-gold);color:#142d32}
+.elvinox-header nav a.nav-enquire{border:0;border-radius:999px;color:#fff;background:linear-gradient(135deg,#c4a068,#a27b45);font-weight:650;padding:12px 20px;box-shadow:0 6px 18px #a27b4533}
+.elvinox-header nav a.nav-enquire:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.page>.hybrid-hero,.page>.hybrid-page-hero{position:relative;min-height:calc(100svh - 86px);height:calc(100svh - 86px);max-height:none;display:flex;align-items:center;justify-content:flex-start;background-position:center center;background-size:cover;background-repeat:no-repeat;isolation:isolate;overflow:hidden;padding:0}
+.page>.hybrid-hero:before,.page>.hybrid-page-hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,26,31,.77) 0%,rgba(8,32,33,.46) 52%,rgba(8,32,33,.07) 100%)}
+.page>.hybrid-hero .wrap,.page>.hybrid-page-hero .wrap{width:min(1180px,88vw);position:relative;z-index:2}
+.page>.hybrid-page-hero h1{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;font-size:clamp(46px,6.2vw,90px);max-width:800px;letter-spacing:-.035em;line-height:1.08;color:#fff}
+.page>.hybrid-page-hero .lead{font-size:clamp(16px,1.6vw,20px);max-width:640px;color:#f0f3ef;line-height:1.7;margin-top:24px}
+.page>.hybrid-page-hero .eyebrow{color:#e3c394}
+.page>.hybrid-hero h1{display:flex;flex-direction:column;align-items:flex-start;max-width:none;color:#fff;font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;font-size:clamp(64px,9vw,146px);line-height:1;letter-spacing:-.045em;font-weight:500}
+.page>.hybrid-hero h1 .home-title-main{display:block;font-style:normal;font-weight:500;text-transform:none}
+.page>.hybrid-hero h1 .home-title-sub{font-size:.39em;line-height:1.4;letter-spacing:.13em;font-weight:500;margin-top:4px}
+@media(max-width:1080px){.elvinox-header .tg{display:block;margin-left:auto}.elvinox-header nav{display:none;position:absolute;left:0;right:0;top:86px;background:#f2efe9;flex-direction:column;align-items:stretch;padding:21px 5vw 26px;gap:7px;border-bottom:1px solid #ddd6c8;box-shadow:0 12px 24px #0002}.elvinox-header.open nav{display:flex}.elvinox-header nav a{padding:10px 2px;font-size:15px}.elvinox-header nav a.nav-enquire{align-self:flex-start;margin-top:8px}.elvinox-header .brand img{width:178px}}
+@media(max-width:650px){.elvinox-header .bar{height:76px}.elvinox-header nav{top:76px}.elvinox-header .brand img{width:156px}.page>.hybrid-hero,.page>.hybrid-page-hero{min-height:calc(100svh - 76px);height:calc(100svh - 76px)}.page>.hybrid-hero .wrap,.page>.hybrid-page-hero .wrap{width:90vw}.page>.hybrid-hero h1{font-size:clamp(52px,11vw,80px)}.page>.hybrid-hero h1 .home-title-sub{font-size:.42em;letter-spacing:.1em}.page>.hybrid-page-hero h1{font-size:clamp(41px,9.5vw,66px)}}

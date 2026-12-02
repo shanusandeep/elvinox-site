@@ -1,0 +1,18 @@
+
+/* Hero-overlay navigation: no white header background or borders. */
+header.elvinox-header{
+ position:absolute!important;top:0;left:0;right:0;z-index:100;
+ background:transparent!important;border:0!important;box-shadow:none!important;
+ backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+header.elvinox-header .bar{height:103px;border:0!important;border-bottom:0!important;max-width:1540px;width:94%;}
+header.elvinox-header .brand img{height:57px;width:auto;background:transparent!important;filter:none!important;}
+header.elvinox-header nav a:not(.btn){color:#fff!important;border-bottom:1px solid transparent;text-shadow:0 1px 10px #0004;}
+header.elvinox-header nav a:not(.btn):hover,header.elvinox-header nav a.on:not(.btn){color:#e9c995!important;border-bottom-color:#e9c995!important;}
+header.elvinox-header nav a.btn{background:#ba9864;color:#172921!important;box-shadow:none;}
+header.elvinox-header .tg{color:#fff;border-color:#ffffff88;}
+@media(max-width:980px){
+ header.elvinox-header .bar{height:85px;width:92%;}
+ header.elvinox-header nav{top:85px;background:#102823f7!important;border:0!important;box-shadow:0 18px 30px #0004;}
+ header.elvinox-header .brand img{height:46px;}
+}

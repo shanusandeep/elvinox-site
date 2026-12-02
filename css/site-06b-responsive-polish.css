@@ -1,0 +1,46 @@
+/* Cross-device responsive polish, preserving the approved desktop design. */
+html,body{max-width:100%;overflow-x:clip}
+.page,.page section,.page .wrap{min-width:0}
+img{max-width:100%}
+#p-terra .elv-series-choice,#p-terra .elv-series-copy,#p-terra .elv-series-grid>*{min-width:0}
+#p-terra .elv-series-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#p-terra .elv-series-copy h3,#p-terra .elv-series-selector h2{overflow-wrap:break-word}
+#p-terra .subnav .wrap{display:flex;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;flex-wrap:nowrap}
+#p-terra .subnav a{flex:0 0 auto;white-space:nowrap}
+#p-terra .tw,#p-terra .full-table,#p-terra .tablewrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+#p-terra table{min-width:600px}
+#p-terra [id]{scroll-margin-top:82px}
+@media(max-width:1080px){
+  #p-terra .subnav .wrap{justify-content:flex-start}
+  #p-terra .elv-series-photo{height:clamp(230px,30vw,340px)}
+}
+@media(max-width:760px){
+  #p-terra .elv-series-selector{padding:62px 0 66px}
+  #p-terra .elv-series-grid{grid-template-columns:1fr;gap:20px}
+  #p-terra .elv-series-photo{height:clamp(245px,62vw,385px)}
+  #p-terra .elv-series-copy{padding:24px 24px 26px}
+  #p-terra .elv-series-copy p{min-height:0}
+  #p-terra .elv-series-selector h2{font-size:clamp(31px,8vw,46px)}
+  #p-terra .elv-series-intro{font-size:16px}
+  #p-terra .elv-series-bottom{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+  #p-terra .elv-series-bottom a{white-space:normal}
+  #p-terra .subnav .wrap{width:100%;padding:9px 4vw;min-height:55px}
+  #p-terra .subnav a{padding:10px 13px;font-size:13px;min-height:42px;display:inline-flex;align-items:center}
+  #p-terra .elv-series-switch{padding:13px 5vw;gap:9px 18px}
+  #p-terra .split,#p-terra .feats,#p-terra .tiles,#p-terra .steps,#p-terra .gal,#p-terra .cimgs,#p-terra .g2,#p-terra .g3,#p-terra .g4{grid-template-columns:1fr}
+  #p-terra .split.rev .pic{order:0}
+  #p-terra .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #p-terra .pic img{height:auto;max-height:520px}
+  #p-terra .gal img{height:290px}
+}
+@media(max-width:420px){
+  #p-terra .elv-series-photo{height:245px}
+  #p-terra .elv-series-copy{padding:21px 19px 24px}
+  #p-terra .elv-series-copy h3{font-size:31px}
+  #p-terra .elv-series-selector h2{font-size:32px}
+  #p-terra .elv-series-action{gap:10px}
+  #p-terra .subnav .wrap{padding:7px 4vw}
+  #p-terra .stats div{padding:22px 10px}
+  #p-terra table{min-width:570px}
+}
+@media(hover:none){#p-terra .elv-series-choice:hover{transform:none}#p-terra .elv-series-choice:hover img{transform:none}}
